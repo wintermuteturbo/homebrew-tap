@@ -1,25 +1,25 @@
 class Skilletor < Formula
   desc "A package manager for agent skills."
   homepage "https://skilletor.bartoldi.xyz"
-  version "0.3.1"
+  version "0.3.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.1/skilletor-aarch64-apple-darwin.tar.xz"
-      sha256 "57097805d6e0dd490b47893cff86b29c1cb32f69ceeeb565cd25cbebf0da7770"
+      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.2/skilletor-aarch64-apple-darwin.tar.xz"
+      sha256 "c214f182fb5f5468522f99029922bb51f2671b6c55dcdc061254f517d2ced664"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.1/skilletor-x86_64-apple-darwin.tar.xz"
-      sha256 "2186bd292c99bdd77c4adc97bf44a29bff52da2901c3a174a5940489ea334889"
+      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.2/skilletor-x86_64-apple-darwin.tar.xz"
+      sha256 "1a15a36367368ee507046ded3ac0bce7ef0259a1f6002e4886c59d45ccf8df8e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.1/skilletor-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "21d4d030760407bbc2b143a511d7eca367754cd61dcfab195aa5864472014e3b"
+      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.2/skilletor-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "ec2de45538928f34cd80acfe48933124c10db041ff23864bd72485910f4c8622"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.1/skilletor-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "9792a929e68482ccb7389bf71a5912c5fdc9c7f5df54defe9eb0dd3cdad6a2fa"
+      url "https://github.com/wintermuteturbo/skilletor-releases/releases/download/v0.3.2/skilletor-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "a1f903b85849249587af591be7f24d8eb0ec3aec9988659326c23df50d931a84"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
